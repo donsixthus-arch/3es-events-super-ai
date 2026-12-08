@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">3ES Events AI</string>
+    <string name="brand_full_name">3ES EVENTS SUPER AI</string>
+    <string name="brand_tagline">EVERYTHING EVENTS. LEARN. CREATE. MANAGE. EARN.</string>
+    <string name="company_name">3ES EVENTS PALACE &amp; SCHOOL</string>
+    <string name="company_location">Moniya, Ibadan, Oyo State, Nigeria</string>
+    <string name="nav_home">Palace</string>
+    <string name="nav_studios">Studios</string>
+    <string name="nav_academy">Academy</string>
+    <string name="nav_business">Business</string>
+    <string name="nav_assistant">Super AI</string>
+</resources>

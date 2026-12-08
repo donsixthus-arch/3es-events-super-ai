@@ -1,0 +1,6 @@
+{
+  "name": "3ES Events AI",
+  "description": "3ES Events Super AI by 3ES Events Palace & School (Moniya, Ibadan) — AI-powered platform for event planning, Nigerian catering, decoration, budgeting, ushering, Alaga traditional weddings, mixology, training academy, business coaching, document generation, social media, and CRM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
